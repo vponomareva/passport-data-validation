@@ -42,7 +42,7 @@ def validate_data(data: DocumentData) -> bool:
 
 @app.post("/")
 async def read_root(data: DocumentData):
-    doc_key = f"result:{data.doc_number}"
+    doc_key = data.get_hash()
 
     cached = await redis_client.get(doc_key)
     if cached is not None:
