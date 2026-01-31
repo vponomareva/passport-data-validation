@@ -13,3 +13,8 @@ dependencies = [
     "redis>=7.1.0",
 ]
 
+[dependency-groups]
+dev = [
+    "flake8>=7.3.0",
+]
+

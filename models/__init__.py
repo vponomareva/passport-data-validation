@@ -1,1 +1,1 @@
-from .models import DocumentData
+from .models import DocumentData  # noqa: F401

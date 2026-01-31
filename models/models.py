@@ -9,7 +9,7 @@ class DocumentData(BaseModel):
     mrz: str = Field(..., min_length=89, max_length=89)
 
     model_config = ConfigDict(frozen=True)
-    
+
     def get_hash(self) -> str:
         data_dict = self.model_dump()
         data_str = json.dumps(data_dict, sort_keys=True)

@@ -1,0 +1,27 @@
+[flake8]
+exclude = 
+    .git,
+    __pycache__,
+    .venv,
+    venv,
+    .env,
+    .pytest_cache,
+    *.pyc,
+    ; tests/
+    migrations,
+    build,
+    dist,
+    .python-version,
+    docker-compose.yml,
+    Dockerfile,
+    .gitignore,
+    how_to_run,
+    mrz_script.py,
+    project_choice.py,
+    pyproject.toml,
+    README.md,
+    uv.lock
+; ignore = E501, W503
+; per-file-ignores = 
+;     __init__.py: F401
+;     tests/*: E501, F841
