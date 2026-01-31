@@ -53,10 +53,3 @@ async def read_root(data: DocumentData):
     await redis_client.setex(doc_key, 3600, str(is_valid).lower())
 
     return {"result": is_valid}
-
-# test_data = {
-#     "birth_date": "22.08.1947",
-#     "doc_number": "0525 185673",
-#     "mrz": "PNRUS<<IVANOV<<IVAN<<IVANOVICH<<<<<<<<<<<<<<\n0521856730RUS7708220M4510220<<<<<<<<<<<<<<44"
-# }
-# print("Тест:", validate_data(DocumentData(**test_data)))

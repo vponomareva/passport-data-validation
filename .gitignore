@@ -9,6 +9,8 @@ wheels/
 # Virtual environments
 .venv
 
+.pytest_cache
+
 # other
 how_to_run
 mrz_script.py
